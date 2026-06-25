@@ -15,6 +15,30 @@
 
 ---
 
+## 🛠️ Custom Modifications in this Repository (by adminsir-glich)
+
+This repository contains a custom deploy of BentoPDF with layout improvements, streamlined page flows, and a unified navigation interface. Below are the specific changes implemented:
+
+1. **Removed Testimonials Section**:
+   - Removed the "What Our Users Say" section from the homepage (`index.html`) to simplify visual density and keep the focus on utility.
+
+2. **Removed Data/Compliance Section**:
+   - Removed the security/compliance badges ("Your data never leaves your device", "GDPR compliance", "CCPA compliance", "HIPAA compliance") from the homepage to clean up unnecessary marketing copy and avoid confusing users.
+
+3. **Re-ordered Homepage Layout**:
+   - Placed the **Tools Grid** immediately below the main Hero section so users can access tools without scrolling through noise.
+   - Moved the **Frequently Asked Questions (FAQ)** section to the absolute bottom of the home page, right above the footer.
+
+4. **Unified Tools Grid Injected on All Pages**:
+   - Created a reusable partial component at `src/partials/tools-grid.html` containing the list of available tools.
+   - Injected this tools grid at the bottom of all auxiliary and tool-specific pages (e.g., FAQ, Privacy, About, 404, and all individual converter/editor pages).
+   - This fixes the issue where navigating to settings, FAQ, or compliance pages would hide the tools grid, ensuring the toolbox is always visible and accessible to the user from anywhere on the site.
+
+5. **Production Docker Deployment**:
+   - Rebuilt and deployed via Docker Compose to reflect all layout improvements.
+
+---
+
 ## Table of Contents
 
 - [Join Us on Discord](#-join-us-on-discord)
