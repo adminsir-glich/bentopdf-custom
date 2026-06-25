@@ -139,12 +139,12 @@ export const hideAlert = () => {
 
 export const switchView = (view: string) => {
   if (view === 'grid') {
-    dom.gridView.classList.remove('hidden');
-    dom.toolInterface.classList.add('hidden');
+    if (dom.gridView) dom.gridView.classList.remove('hidden');
+    if (dom.toolInterface) dom.toolInterface.classList.add('hidden');
     // show hero and features and header
-    dom.heroSection.classList.remove('hidden');
-    dom.featuresSection.classList.remove('hidden');
-    dom.toolsHeader.classList.remove('hidden');
+    if (dom.heroSection) dom.heroSection.classList.remove('hidden');
+    if (dom.featuresSection) dom.featuresSection.classList.remove('hidden');
+    if (dom.toolsHeader) dom.toolsHeader.classList.remove('hidden');
     // show dividers
     dom.dividers.forEach((divider) => {
       divider.classList.remove('hidden');
@@ -156,11 +156,11 @@ export const switchView = (view: string) => {
 
     resetState();
   } else {
-    dom.gridView.classList.add('hidden');
-    dom.toolInterface.classList.remove('hidden');
-    dom.featuresSection.classList.add('hidden');
-    dom.heroSection.classList.add('hidden');
-    dom.toolsHeader.classList.add('hidden');
+    if (dom.gridView) dom.gridView.classList.add('hidden');
+    if (dom.toolInterface) dom.toolInterface.classList.remove('hidden');
+    if (dom.featuresSection) dom.featuresSection.classList.add('hidden');
+    if (dom.heroSection) dom.heroSection.classList.add('hidden');
+    if (dom.toolsHeader) dom.toolsHeader.classList.add('hidden');
     dom.dividers.forEach((divider) => {
       divider.classList.add('hidden');
     });
